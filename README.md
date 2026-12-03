@@ -12,6 +12,7 @@ Java And DSA Problems
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0283-move-zeroes/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -26,6 +27,7 @@ Java And DSA Problems
 | [0125-valid-palindrome](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/cool-rohitsharma/DataStructuresAndJavaConcepts/tree/main/0344-reverse-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
